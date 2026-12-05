@@ -1,0 +1,67 @@
+date_utc,provider,kind,status,source
+2026-06-09,Claude,automatic,counted,https://x.com/ClaudeDevs/status/2064464557951852643
+2026-06-13,Claude,automatic,counted,https://x.com/ClaudeDevs/status/2065621176735646006
+2026-06-18,Codex,automatic,counted,https://x.com/thsottiaux/status/2067399435009622521
+2026-06-18,Codex,banked,counted,https://x.com/thsottiaux/status/2067399435009622521
+2026-06-19,Claude,automatic,affected accounts only,https://x.com/ClaudeDevs/status/2067802163498352929
+2026-06-20,Claude,automatic,counted,https://x.com/ClaudeDevs/status/2068122937308426676
+2026-06-26,Codex,automatic,counted,https://x.com/thsottiaux/status/2070653282440405046
+2026-06-28,Codex,automatic,counted,https://x.com/thsottiaux/status/2071381664853319742
+2026-06-29,Codex,automatic,counted,https://x.com/thsottiaux/status/2071740419030053227
+2026-06-29,Codex,banked,counted,https://x.com/thsottiaux/status/2071740419030053227
+2026-07-01,Claude,automatic,counted,https://x.com/ClaudeDevs/status/2072429181565288665
+2026-07-09,Codex,automatic,counted,https://x.com/thsottiaux/status/2075330198887940337
+2026-07-09,Claude,automatic,counted,https://x.com/ClaudeDevs/status/2075279141352706215
+2026-07-10,Codex,automatic,counted,https://x.com/thsottiaux/status/2075641131002700120
+2026-07-11,Codex,automatic,counted,https://x.com/thsottiaux/status/2075820987833274448
+2026-07-12,Codex,banked,limited cohort,https://x.com/thsottiaux/status/2076418567143408112
+2026-07-13,Codex,banked,counted,https://x.com/thsottiaux/status/2076735790567338203
+2026-07-14,Codex,automatic,counted,https://x.com/thsottiaux/status/2077114635308986427
+2026-07-16,Codex,automatic,counted,https://x.com/thsottiaux/status/2077607697487188198
+2026-07-16,Claude,automatic,counted,https://x.com/ClaudeDevs/status/2077603834453770467
+2026-07-18,Codex,automatic,counted,https://x.com/thsottiaux/status/2078320950488297917
+2026-07-21,Codex,automatic,counted,https://x.com/thsottiaux/status/2079609157934886975
+2026-07-25,Codex,automatic,counted,https://x.com/thsottiaux/status/2081096447718723984
+2026-07-28,Codex,automatic,counted,https://x.com/thsottiaux/status/2081940052154933696
+2026-07-29,Codex,automatic,counted,https://x.com/thsottiaux/status/2082317452755751098
+2026-08-01,Codex,automatic,counted,https://x.com/thsottiaux/status/2083395449814229287
+2026-08-08,Codex,automatic,counted,https://x.com/thsottiaux/status/2086188036493344823
+2026-08-11,Codex,automatic,counted,https://x.com/thsottiaux/status/2086972802457063486
+2026-08-13,Codex,automatic,counted,https://x.com/thsottiaux/status/2087706104814023111
+2026-08-21,Codex,banked,counted,https://x.com/thsottiaux/status/2090766694897619318
+2026-08-24,Codex,automatic,counted,https://x.com/thsottiaux/status/2091688655828246890
+2026-08-25,Codex,automatic,counted,https://x.com/thsottiaux/status/2092311059197808936
+2026-08-27,Codex,automatic,counted,https://x.com/thsottiaux/status/2093014447833116908
+2026-08-29,Codex,automatic,counted,https://x.com/thsottiaux/status/2093801758665715784
+2026-08-31,Codex,automatic,counted,https://x.com/thsottiaux/status/2094252447271366730
+2026-09-01,Claude,automatic,counted,https://x.com/ClaudeDevs/status/2094856679250919746
+2026-09-03,Codex,banked,counted,https://x.com/thsottiaux/status/2095651088502591861
+2026-09-04,Claude,automatic,Pro eligibility unclear,https://www.reddit.com/r/ClaudeAI/comments/1w7ffob/we_got_a_limits_reset
+2026-09-05,Codex,banked,counted,https://x.com/thsottiaux/status/2096035437299237298
+2026-09-08,Codex,automatic,counted,https://x.com/thsottiaux/status/2097043464538264003
+2026-09-12,Codex,automatic,counted,https://x.com/thsottiaux/status/2098685367058612394
+2026-09-22,Claude,banked,counted,https://www.anthropic.com/news/claude-opus-5-5
+2026-09-22,Codex,banked,counted,https://x.com/thsottiaux/status/2102463847714247142
+2026-09-26,Codex,automatic,counted,https://x.com/thsottiaux/status/2103911959544610829
+2026-09-29,Codex,banked,account-only,https://codex-reset.com/timeline
+2026-10-02,Codex,automatic,counted,https://x.com/thsottiaux/status/2106131810921136451
+2026-10-07,Codex,automatic,counted,https://x.com/thsottiaux/status/2107676072871600470
+2026-10-07,Codex,banked,counted,https://x.com/thsottiaux/status/2107913674593644711
+2026-10-11,Codex,automatic,counted,https://x.com/thsottiaux/status/2109132167112782291
+2026-10-13,Codex,automatic,counted,https://x.com/thsottiaux/status/2109812360596865224
+2026-10-15,Codex,automatic,counted,https://x.com/thsottiaux/status/2110595554036400151
+2026-10-17,Codex,automatic,counted,https://x.com/thsottiaux/status/2111492738025959922
+2026-10-20,Codex,automatic,counted,https://x.com/thsottiaux/status/2112432076767289678
+2026-10-22,Codex,automatic,counted,https://x.com/thsottiaux/status/2113162277688070445
+2026-10-23,Codex,automatic,timing unconfirmed,https://x.com/thsottiaux/status/2113492502355562875
+2026-10-25,Codex,automatic,timing unconfirmed,https://x.com/thsottiaux/status/2114200291319124163
+2026-10-26,Codex,automatic,counted,https://x.com/thsottiaux/status/2114588174249071102
+2026-10-28,Codex,automatic,timing unconfirmed,https://x.com/thsottiaux/status/2115273253711409208
+2026-10-31,Codex,banked,account-only,https://codex-reset.com/timeline
+2026-11-01,Codex,banked,account-only,https://codex-reset.com/timeline
+2026-11-09,Claude,banked,counted,https://support.claude.com/en/articles/17506494-claude-fable-5-2-launch-offers
+2026-11-12,Codex,banked,counted,https://x.com/thsottiaux/status/2120999993079451919
+2026-11-24,Codex,banked,Business only,https://x.com/thsottiaux/status/2125299248782778588
+2026-11-26,Codex,banked,counted,https://x.com/thsottiaux/status/2125853628250599730
+2026-11-26,Codex,banked,same grant announced,https://x.com/thsottiaux/status/2125784147889393806
+2026-12-02,Codex,automatic,timing unconfirmed,https://x.com/thsottiaux/status/2127647342405054646
