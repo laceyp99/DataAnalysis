@@ -2232,7 +2232,7 @@ vertical-align: -.125em;
 </div>
 </div>
 </div>
-<p>Opus used AA’s default fallback policy. Output includes reasoning and answer tokens. Each bar uses the evaluation’s cache-adjusted token pricing. A provider’s max setting identifies the configuration; it does not fix a common compute budget.</p>
+<p>Opus used AA’s default fallback policy. Output includes reasoning and answer tokens. Artificial Analysis estimates cache reads from the cacheable input and hit rate, then prices every remaining input token as a cache write. For Opus 5.5 this gives <strong>$13.46 per attempt</strong>. Pricing the 54.68 million input tokens outside the cacheable set at Anthropic’s ordinary $4 rate instead of the $5 five-minute write rate gives <strong>$13.04</strong>. The bars use the benchmark convention. <a href="https://artificialanalysis.ai/_next/static/immutable/chunks/0wygpiing3bci.js">Benchmark calculation</a> / <a href="https://platform.claude.com/docs/en/about-claude/pricing">Anthropic token rates</a> A provider’s max setting identifies the configuration; it does not fix a common compute budget.</p>
 </section>
 <section id="how-many-coding-tasks-could-a-20-subscription-cover" class="level2">
 <h2 class="anchored" data-anchor-id="how-many-coding-tasks-could-a-20-subscription-cover">Estimated benchmark attempts at full subscription use</h2>
