@@ -9,7 +9,7 @@ This repository explores music datasets and the economics of AI coding subscript
 | **Does MERT match the groove or the drum kit?** compares kit and rhythm similarity across 192 listening trials. | [Open the drum study](drum-kit-vs-rhythm/report.html) | [Drum study guide](drum-kit-vs-rhythm/README.md) |
 | **The sound of high energy** explores Spotify’s audio features and genre mix. | [Open the Spotify report](spotify-tracks/report.html) | [Spotify study guide](spotify-tracks/README.md) |
 | **What repeated lines do to the numbers** explores distributions of repeated lines and word groups in Genius lyrics. | [Open the Genius report](genius-lyrics/report.html) | [Genius study guide](genius-lyrics/README.md) |
-| **How much coding does a $20 subscription buy?** compares Claude Pro and ChatGPT Plus with API prices. | [Subscription report](tokenomics/report.html) | [Notebook](tokenomics/report.ipynb) / [Priors source rows](tokenomics/priors-2026-12-05.csv) |
+| **How much coding does a $20 subscription buy?** compares Claude Pro and ChatGPT Plus with API prices. | [Subscription report](tokenomics/report.html) | [Notebook](tokenomics/report.ipynb) / [Priors source rows](tokenomics/priors-2026-12-11.csv) |
 | **What is a coding subscription reset worth?** examines renewal timing and documented reset campaigns. | [Reset report](tokenomics/resets.html) | [Notebook](tokenomics/resets.ipynb) / [Event ledger](tokenomics/reset-events.csv) |
 
 Open the HTML files in a local browser. Each report includes its figures and can be read without Python or the source data.
